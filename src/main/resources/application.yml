@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: excel-quote-exporter
+
+logging:
+  file:
+    encoding: UTF-8
+
+server:
+  port: ${SERVER_PORT}
+
+token: ${TOKEN}
+
