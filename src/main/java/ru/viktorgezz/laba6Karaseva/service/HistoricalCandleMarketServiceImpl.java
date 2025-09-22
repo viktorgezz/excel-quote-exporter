@@ -26,7 +26,7 @@ import static ru.tinkoff.piapi.core.utils.MapperUtils.mapUnitsAndNanos;
 @Slf4j
 public class HistoricalCandleMarketServiceImpl implements HistoricalCandleMarketService {
 
-    private final int TIME_BACK = 365;
+    private final int TIME_BACK = 32;
 
     private final MarketDataService marketDataService;
     private final InstrumentsService instrumentsService;
